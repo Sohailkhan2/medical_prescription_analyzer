@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback - MedAnalyzer</title>
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/profile.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<html>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-area">
+            <div class="main-header-area">
+                <div class="container">
+                    <div class="row align-items-center justify-content-between">
+                        <div class="logo-img">
+                            <a href="index.html" class="logo-link">
+                                <i class="fas fa-heartbeat"></i>
+                                MedAnalyzer
+                            </a>
+                        </div>
+                        <nav class="main-menu">
+                            <ul class="nav-links">
+                                <li><a href="dashboard.html">Dashboard</a></li>
+                                <li><a href="#">Prediction</a></li>
+                                <li><a href="profile.html">Profile</a></li>
+                                <li><a href="feedback.html">Feedback</a></li>
+                            </ul>
+                        </nav>
+                        <div class="logout">
+                            <button type="button" class="logout-btn">Logout</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section>
+        <form id="profileForm">
+            <div class="profile-card">
+                <h2>Profile info</h2>
+                <div class="message success" id="successMessage">
+                    Profile updated successfully!
+                </div>
+                <div class="profile-content">
+                    <div class="profile-left">
+                        <img src="https://cdn-icons-png.flaticon.com/512/5231/5231019.png" alt="Profile Image"
+                            class="profile-img" id="profilePreview" />
+                        <input type="file" id="file-upload" accept="image/*" disabled onchange="previewImage(event)">
+                        <button type="button" class="edit-btn" id="editBtn">Edit Info</button>
+                        <button type="button" class="save-btn" id="saveBtn" style="display: none;">Save Changes</button>
+                    </div>
+                    <div class="profile-right">
+                        <div class="input-group">
+                            <label>Username</label>
+                            <input type="text" id="username" value="user" disabled />
+                        </div>
+                        <div class="input-group">
+                            <label>Email</label>
+                            <input type="email" id="email" value="user@gmail.com" disabled />
+                        </div>
+                        <div class="input-group">
+                            <label>Age</label>
+                            <input type="text" id="age" value="20" disabled />
+                        </div>
+                        <div class="input-group">
+                            <label>Address</label>
+                            <input type="text" id="address" value="LB Nagar" disabled />
+                        </div>
+                        <div class="input-group">
+                            <label>Phone no.</label>
+                            <input type="text" id="phone" value="1234567890" disabled />
+                        </div>
+                        <div class="input-group">
+                            <label>Password</label>
+                            <input type="password" id="password" value="123" disabled />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </form>
+    </section>
+    <!-- Footer -->
+    <footer class="footer-area text-light py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6 mb-4 mb-md-0">
+                    <div class="logo-img">
+                        <a href="index.html">
+                            <i class="fas fa-heartbeat me-2"></i>
+                            MedAnalyzer
+                        </a>
+                    </div>
+                    <p class="text-muted mb-3">ML-powered prescription analysis for safer healthcare.</p>
+                    <div class="d-flex gap-3 footer-icons">
+                        <a href="#" class="text-light"><i class="fab fa-linkedin fa-lg"></i></a>
+                        <a href="#" class="text-light"><i class="fab fa-twitter fa-lg"></i></a>
+                        <a href="#" class="text-light"><i class="fab fa-facebook fa-lg"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6 text-md-end right-cont">
+                    <p class="text-muted mb-2">© 2025 MedAnalyzer. All rights reserved.</p>
+                    <p class="text-muted mb-0">Made with <i class="fas fa-heart text-danger"></i> for better healthcare
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function previewImage(event) {
+            const file = event.target.files[0];
+            const reader = new FileReader();
+            reader.onload = function () {
+                const preview = document.getElementById("profilePreview");
+                preview.src = reader.result;
+            };
+            if (file) {
+                reader.readAsDataURL(file);
+            }
+        }
+
+        const editBtn = document.getElementById("editBtn");
+        const saveBtn = document.getElementById("saveBtn");
+        const inputs = document.querySelectorAll(".profile-right input");
+        const fileUpload = document.getElementById("file-upload");
+        const successMessage = document.getElementById("successMessage");
+
+        // Store original values for reset
+        const originalValues = {
+            username: document.getElementById("username").value,
+            email: document.getElementById("email").value,
+            age: document.getElementById("age").value,
+            address: document.getElementById("address").value,
+            phone: document.getElementById("phone").value,
+            password: document.getElementById("password").value
+        };
+
+        editBtn.addEventListener("click", () => {
+            inputs.forEach(input => {
+                input.disabled = false;
+                input.style.background = "#fff";
+            });
+            fileUpload.disabled = false; // ✅ Enable profile pic selection
+            editBtn.style.display = "none";
+            saveBtn.style.display = "block";
+        });
+
+        saveBtn.addEventListener("click", () => {
+            inputs.forEach(input => {
+                input.disabled = true;
+                input.style.background = "#f2f2f2";
+            });
+            fileUpload.disabled = true; // ✅ Disable file input after save
+            editBtn.style.display = "block";
+            saveBtn.style.display = "none";
+
+            // Show success message
+            successMessage.style.display = "block";
+
+            // Hide message after 3 seconds
+            setTimeout(() => {
+                successMessage.style.display = "none";
+            }, 3000);
+
+            // Log updated values
+            console.log("Updated profile:");
+            console.log("Username:", document.getElementById("username").value);
+            console.log("Email:", document.getElementById("email").value);
+            console.log("Age:", document.getElementById("age").value);
+            console.log("Address:", document.getElementById("address").value);
+            console.log("Phone:", document.getElementById("phone").value);
+            console.log("Password:", document.getElementById("password").value);
+        });
+    </script>
+
+</body>
+
+</html>

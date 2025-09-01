@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>signup - page</title>
+    <link rel="stylesheet" href="./css/signup.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/magnific-popup.css">
+    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/themify-icons.css">
+    <link rel="stylesheet" href="css/nice-select.css">
+    <link rel="stylesheet" href="css/flaticon.css">
+    <link rel="stylesheet" href="css/gijgo.css">
+    <link rel="stylesheet" href="css/animate.css">
+    <link rel="stylesheet" href="css/slicknav.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="./css/contact.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<header>
+    <div class="header-area">
+        <div id="sticky-header" class="main-header-area">
+            <div class="container">
+                <div class="row align-items-center">
+                    <!-- Logo -->
+                    <div class="col-6 col-lg-3">
+                        <div class="logo-img">
+                            <a href="index.html">
+                                <i class="fas fa-heartbeat me-2"></i>
+                                MedAnalyzer
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Desktop Nav + Buttons -->
+                    <div class="col-lg-9 d-none d-lg-flex justify-content-end">
+                        <div class="menu_wrap_inner d-flex align-items-center">
+                            <div class="main-menu">
+                                <nav>
+                                    <ul id="navigation">
+                                        <li><a href="index.html">Home</a></li>
+                                        <li><a href="about.html">About</a></li>
+                                        <li><a href="contact.html">Contact</a></li>
+                                        <li><a href="admin-login.html">Admin</a></li>
+                                    </ul>
+                                </nav>
+                            </div>
+                            <div class="book_room">
+                                <div class="book_btn d-flex">
+                                    <a class="popup-with-form" href="login.html">Sign In</a>
+                                    <a class="popup-with-form" href="signup.html">Sign Up</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mobile Burger (right side) -->
+                    <div class="col-6 d-flex d-lg-none justify-content-end">
+                        <div class="mobile_menu">
+                            <i class="fas fa-bars"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mobile Nav Dropdown -->
+                <div class="mobile-nav d-lg-none" id="mobileNav">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="admin-login.html">Admin</a></li>
+                        <li><a href="login.html">Sign In</a></li>
+                        <li><a href="signup.html">Sign Up</a></li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</header>
+
+
+<!-- Split Signup Section -->
+<section class="signup-section">
+    <div class="signup-container">
+        <div class="signup-row">
+            <!-- Left: Image -->
+            <div class="signup-image-col">
+                <div class="signup-image">
+                    <img src="./img/signup-img.jpg" alt="Medical Team">
+                </div>
+            </div>
+
+            <!-- Right: Signup Form -->
+            <div class="signup-form-col">
+                <div class="auth-card">
+                    <div class="text-center">
+                        <h2 class="auth-title">Create Account</h2>
+                    </div>
+
+                    <form id="signupForm">
+                        <!-- Profile Picture Upload -->
+                        <div class="profile-section">
+                            <div class="profile-picture" id="profileContainer" style="cursor: pointer;">
+                                <img id="profilePreview" class="profile-preview" src="" alt="Profile Preview">
+                                <div class="profile-placeholder">
+                                    <i class="fas fa-camera"></i>
+                                    <span>Upload Photo</span>
+                                </div>
+                                <input type="file" id="profileInput" class="profile-input" accept="image/*">
+                            </div>
+                        </div>
+
+                        <!-- Full Name -->
+                        <div class="form-floating full-width">
+                            <i class="bx bxs-user input-icon"></i>
+                            <input type="text" class="form-control" id="fullName" placeholder="" required>
+                            <label for="fullName" class="form-label">Full Name</label>
+                        </div>
+
+                        <!-- Email -->
+                        <div class="form-floating full-width">
+                            <i class="bx bxs-envelope input-icon"></i>
+                            <input type="email" class="form-control" id="signupEmail" placeholder="" required>
+                            <label for="signupEmail" class="form-label">Email Address</label>
+                        </div>
+
+                        <div class="form-row">
+                            <!-- Phone Number -->
+                            <div class="form-floating">
+                                <i class="bx bxs-phone input-icon"></i>
+                                <input type="tel" class="form-control" id="phoneNumber" placeholder="" required>
+                                <label for="phoneNumber" class="form-label">Phone Number</label>
+                            </div>
+
+                            <!-- Age -->
+                            <div class="form-floating">
+                                <i class='bx bxs-cake input-icon'></i>
+                                <input type="number" class="form-control" id="age" placeholder="" min="1" max="120"
+                                    required>
+                                <label for="age" class="form-label">Age</label>
+                            </div>
+                        </div>
+
+                        <!-- Address -->
+                        <div class="form-floating full-width">
+                            <i class='bx bxs-map input-icon'></i>
+                            <textarea class="form-control" id="address" placeholder="" required
+                                style="height: 100px;"></textarea>
+                            <label for="address" class="form-label">Full Address</label>
+                        </div>
+
+                        <div class="form-row">
+                            <!-- Password -->
+                            <div class="form-floating">
+                                <i class="bx bxs-lock-alt input-icon"></i>
+                                <input type="password" class="form-control" id="signupPassword" placeholder="" required>
+                                <label for="signupPassword" class="form-label">Password</label>
+                                <div class="password-strength">
+                                    <div class="strength-meter" id="passwordStrength"></div>
+                                </div>
+                            </div>
+
+                            <!-- Confirm Password -->
+                            <div class="form-floating">
+                                <i class="bx bxs-lock input-icon"></i>
+                                <input type="password" class="form-control" id="confirmPassword" placeholder=""
+                                    required>
+                                <label for="confirmPassword" class="form-label">Confirm Password</label>
+                                <div class="password-match" id="passwordMatch">Passwords match!</div>
+                                <div class="password-mismatch" id="passwordMismatch">Passwords do not match</div>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn-signup">
+                            <i class="fas fa-user-plus me-2"></i>Create Account
+                        </button>
+
+                        <div class="divider">
+                            <div class="divider-line"></div>
+                            <div class="divider-text">Already registered?</div>
+                            <div class="divider-line"></div>
+                        </div>
+
+                        <p class="login-link">
+                            Already have an account? <a href="login.html">Sign in here</a>
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<footer class="footer-area text-light py-5">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-md-6 mb-4 mb-md-0">
+                <div class="logo-img">
+                    <a href="index.html">
+                        <i class="fas fa-heartbeat me-2"></i>
+                        MedAnalyzer
+                    </a>
+                </div>
+                <p class="text-muted mb-3">ML-powered prescription analysis for safer healthcare.</p>
+                <div class="d-flex gap-3 footer-icons">
+                    <a href="#" class="text-light"><i class="fab fa-linkedin fa-lg"></i></a>
+                    <a href="#" class="text-light"><i class="fab fa-twitter fa-lg"></i></a>
+                    <a href="#" class="text-light"><i class="fab fa-facebook fa-lg"></i></a>
+                </div>
+            </div>
+            <div class="col-md-6 text-md-end right-cont">
+                <p class="text-muted mb-2">© 2025 MedAnalyzer. All rights reserved.</p>
+                <p class="text-muted mb-0">Made with <i class="fas fa-heart text-danger"></i> for better healthcare</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script>
+    // Gender selection
+    const genderOptions = document.querySelectorAll('.gender-option');
+    genderOptions.forEach(option => {
+        option.addEventListener('click', () => {
+            // Remove selected class from all options
+            genderOptions.forEach(opt => opt.classList.remove('selected'));
+
+            // Add selected class to clicked option
+            option.classList.add('selected');
+
+            // Set the hidden input value
+            document.getElementById('gender').value = option.querySelector('span').textContent;
+        });
+    });
+
+    // Password strength indicator
+    document.getElementById('signupPassword').addEventListener('input', function () {
+        const password = this.value;
+        const strengthMeter = document.getElementById('passwordStrength');
+        let strength = 0;
+
+        // Check password length
+        if (password.length >= 8) strength += 25;
+
+        // Check for lowercase letters
+        if (/[a-z]/.test(password)) strength += 25;
+
+        // Check for uppercase letters
+        if (/[A-Z]/.test(password)) strength += 25;
+
+        // Check for numbers and special characters
+        if (/[0-9!@#$%^&*]/.test(password)) strength += 25;
+
+        // Update strength meter
+        strengthMeter.style.width = strength + '%';
+
+        // Update color based on strength
+        if (strength < 50) {
+            strengthMeter.style.background = '#ef4444';
+        } else if (strength < 75) {
+            strengthMeter.style.background = '#f59e0b';
+        } else {
+            strengthMeter.style.background = '#10b981';
+        }
+    });
+
+    // Password match validation
+    const passwordInput = document.getElementById('signupPassword');
+    const confirmPasswordInput = document.getElementById('confirmPassword');
+    const passwordMatch = document.getElementById('passwordMatch');
+    const passwordMismatch = document.getElementById('passwordMismatch');
+
+    confirmPasswordInput.addEventListener('input', function () {
+        if (passwordInput.value === this.value && passwordInput.value !== '') {
+            passwordMatch.style.display = 'block';
+            passwordMismatch.style.display = 'none';
+        } else if (this.value !== '') {
+            passwordMismatch.style.display = 'block';
+            passwordMatch.style.display = 'none';
+        } else {
+            passwordMatch.style.display = 'none';
+            passwordMismatch.style.display = 'none';
+        }
+    });
+
+    // Profile picture upload
+    const profileContainer = document.getElementById('profileContainer');
+    const profileInput = document.getElementById('profileInput');
+    const profilePreview = document.getElementById('profilePreview');
+    const profilePlaceholder = document.querySelector('.profile-placeholder');
+
+    // Click on container to trigger file input
+    profileContainer.addEventListener('click', () => {
+        profileInput.click();
+    });
+
+    // When a file is selected
+    profileInput.addEventListener('change', function () {
+        const file = this.files[0];
+        if (file) {
+            const reader = new FileReader();
+            reader.onload = function (e) {
+                profilePreview.src = e.target.result;
+                profilePreview.style.display = 'block';
+                profilePlaceholder.style.display = 'none';
+            };
+            reader.readAsDataURL(file);
+        }
+    });
+
+    // Form validation
+    document.getElementById('signupForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+
+        // Get form values
+        const fullName = document.getElementById('fullName').value;
+        const email = document.getElementById('signupEmail').value;
+        const phone = document.getElementById('phoneNumber').value;
+        const age = document.getElementById('age').value;
+        const address = document.getElementById('address').value;
+        const password = document.getElementById('signupPassword').value;
+        const confirmPassword = document.getElementById('confirmPassword').value;
+        const gender = document.getElementById('gender').value;
+
+        // Simple validation
+        if (!fullName || !email || !phone || !age || !address || !password || !confirmPassword || !gender) {
+            alert('Please fill in all required fields');
+            return;
+        }
+
+        if (password !== confirmPassword) {
+            alert('Passwords do not match');
+            return;
+        }
+
+        // Simulate successful signup
+        alert('Account created successfully! Welcome to MedAnalyzer');
+        // In a real application, you would submit the form
+        // this.submit();
+    });
+
+    // Select elements
+    const burger = document.querySelector(".mobile_menu");
+    const mobileNav = document.querySelector(".mobile-nav");
+
+    // Toggle on burger click
+    burger.addEventListener("click", () => {
+        mobileNav.classList.toggle("show");
+    });
+
+    // Optional: close menu when a link is clicked
+    document.querySelectorAll(".mobile-nav a").forEach(link => {
+        link.addEventListener("click", () => {
+            mobileNav.classList.remove("show");
+        });
+    });
+</script>
+</body>
+
+</html>

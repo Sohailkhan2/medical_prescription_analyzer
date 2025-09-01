@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login - page</title>
+    <link rel="stylesheet" href="./css/login.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/magnific-popup.css">
+    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/themify-icons.css">
+    <link rel="stylesheet" href="css/nice-select.css">
+    <link rel="stylesheet" href="css/flaticon.css">
+    <link rel="stylesheet" href="css/gijgo.css">
+    <link rel="stylesheet" href="css/animate.css">
+    <link rel="stylesheet" href="css/slicknav.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="./css/contact.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-area">
+            <div id="sticky-header" class="main-header-area">
+                <div class="container">
+                    <div class="row align-items-center">
+                        <!-- Logo -->
+                        <div class="col-6 col-lg-3">
+                            <div class="logo-img">
+                                <a href="index.html">
+                                    <i class="fas fa-heartbeat me-2"></i>
+                                    MedAnalyzer
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Desktop Menu + Buttons -->
+                        <div class="col-lg-9 d-none d-lg-flex justify-content-end">
+                            <div class="menu_wrap_inner d-flex align-items-center">
+                                <div class="main-menu">
+                                    <nav>
+                                        <ul id="navigation">
+                                            <li><a href="index.html">Home</a></li>
+                                            <li><a href="about.html">About</a></li>
+                                            <li><a href="contact.html">Contact</a></li>
+                                            <li><a href="admin-login.html">Admin</a></li>
+                                        </ul>
+                                    </nav>
+                                </div>
+                                <div class="book_room">
+                                    <div class="book_btn d-flex">
+                                        <a href="login.html">Sign In</a>
+                                        <a href="signup.html">Sign Up</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Mobile Menu Toggle (right side) -->
+                        <div class="col-6 d-flex d-lg-none justify-content-end">
+                            <div class="mobile_menu">
+                                <i class="fas fa-bars"
+                                    style="font-size: 1.5rem; color: var(--primary-color); cursor: pointer;"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mobile Nav Dropdown -->
+                    <div class="mobile-nav d-lg-none" id="mobileNav">
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                            <li><a href="admin-login.html">Admin</a></li>
+                            <li><a href="login.html">Sign In</a></li>
+                            <li><a href="signup.html">Sign Up</a></li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- Split Login Section -->
+    <!-- Split Login Section -->
+    <section class="login-section">
+        <div class="login-container">
+            <div class="login-row">
+                <!-- Left: Image -->
+                <div class="login-image-col">
+                    <div class="login-image">
+                        <img src="./img/login-img.jpg" alt="Healthcare Professional">
+                    </div>
+                </div>
+
+                <!-- Right: Login Form -->
+                <div class="login-form-col">
+                    <div class="auth-card">
+                        <div class="text-center">
+                            <i class="fas fa-user-circle"></i>
+                            <h2 class="auth-title">Welcome Back</h2>
+                            <p class="auth-subtitle">Sign in to access your dashboard</p>
+                        </div>
+
+                        <form id="loginForm">
+                            <div class="form-floating ">
+                                <i class="bx bxs-user input-icon"></i>
+                                <input type="email" class="form-control" id="loginEmail" placeholder="" required>
+                                <label for="loginEmail" class="form-label">Email</label>
+                            </div>
+
+                            <div class="form-floating">
+                                <i class="bx bxs-lock-alt input-icon"></i>
+                                <input type="password" class="form-control" id="loginPassword" placeholder="" required>
+                                <label for="loginPassword" class="form-label">Password</label>
+                            </div>
+
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="rememberMe">
+                                <label class="form-check-label" for="rememberMe">Remember me</label>
+                            </div>
+
+                            <button type="submit" class="btn-login">
+                                <i class="fas fa-sign-in-alt me-2"></i>Sign In
+                            </button>
+
+                            <a href="#forgot-password" class="forgot-password">Forgot your password?</a>
+
+                            <div class="divider">
+                                <div class="divider-line"></div>
+                                <div class="divider-text">or</div>
+                                <div class="divider-line"></div>
+                            </div>
+
+                            <p class="signup-link">
+                                Don't have an account? <a href="signup.html">Sign up here</a>
+                            </p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="footer-area text-light py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6 mb-4 mb-md-0">
+                    <div class="logo-img">
+                        <a href="index.html">
+                            <i class="fas fa-heartbeat me-2"></i>
+                            MedAnalyzer
+                        </a>
+                    </div>
+                    <p class="text-muted mb-3">ML-powered prescription analysis for safer healthcare.</p>
+                    <div class="d-flex gap-3 footer-icons">
+                        <a href="#" class="text-light"><i class="fab fa-linkedin fa-lg"></i></a>
+                        <a href="#" class="text-light"><i class="fab fa-twitter fa-lg"></i></a>
+                        <a href="#" class="text-light"><i class="fab fa-facebook fa-lg"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6 text-md-end right-cont">
+                    <p class="text-muted mb-2">© 2025 MedAnalyzer. All rights reserved.</p>
+                    <p class="text-muted mb-0">Made with <i class="fas fa-heart text-danger"></i> for better healthcare
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+    <script>
+        // Simple form validation
+        document.getElementById('loginForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            const email = document.getElementById('loginEmail').value;
+            const password = document.getElementById('loginPassword').value;
+
+            if (email && password) {
+                // Simulate successful login
+                alert('Login successful! Redirecting to dashboard...');
+                // In a real application, you would redirect to the dashboard
+                // window.location.href = 'dashboard.html';
+            } else {
+                alert('Please fill in all fields');
+            }
+        });
+
+        const menuIcon = document.querySelector(".mobile_menu i");
+        const mobileNav = document.getElementById("mobileNav");
+
+        menuIcon.addEventListener("click", () => {
+            mobileNav.style.display = mobileNav.style.display === "block" ? "none" : "block";
+        });
+
+        // Optional: close menu when clicking outside
+        window.addEventListener('click', function (e) {
+            if (!mobileNav.contains(e.target) && !menuIcon.contains(e.target)) {
+                mobileNav.style.display = 'none';
+            }
+        });
+
+    </script>
+</body>
+
+</html>

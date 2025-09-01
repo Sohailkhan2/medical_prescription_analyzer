@@ -1,0 +1,1745 @@
+@import url("https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,500,700|Work+Sans:300,400,500,600,700,900&display=swap");
+@import url("https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,500,700|Work+Sans:300,400,500,600,700,900&display=swap");
+/* line 1, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_extend.scss */
+
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.flex-center-start {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  justify-content: start;
+}
+
+/* line 13, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_extend.scss */
+.overlay::before {
+  background-image: -moz-linear-gradient(0deg, rgba(0, 28, 100, 0.8) 21%, rgba(0, 28, 100, 0.8) 22%, rgba(0, 53, 187, 0.3) 100%, #0035bb 100%);
+  background-image: -webkit-linear-gradient(0deg, rgba(0, 28, 100, 0.8) 21%, rgba(0, 28, 100, 0.8) 22%, rgba(0, 53, 187, 0.3) 100%, #0035bb 100%);
+  background-image: -ms-linear-gradient(0deg, rgba(0, 28, 100, 0.8) 21%, rgba(0, 28, 100, 0.8) 22%, rgba(0, 53, 187, 0.3) 100%, #0035bb 100%);
+}
+/* line 18, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_extend.scss */
+.boxed-btn6, .boxed-btn6:hover {
+  background-image: -moz-linear-gradient(0deg, #24c0f1 0%, #4c9afe 100%);
+  background-image: -webkit-linear-gradient(0deg, #24c0f1 0%, #4c9afe 100%);
+  background-image: -ms-linear-gradient(0deg, #24c0f1 0%, #4c9afe 100%);
+}
+
+/* Normal desktop :1200px. */
+/* Normal desktop :992px. */
+/* Tablet desktop :768px. */
+/* small mobile :320px. */
+/* Large Mobile :480px. */
+/* 1. Theme default css */
+/* line 1, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_extend.scss */
+.flex-center-start {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  justify-content: start;
+}
+
+/* line 13, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_extend.scss */
+.overlay::before {
+  background-image: -moz-linear-gradient(0deg, rgba(0, 28, 100, 0.8) 21%, rgba(0, 28, 100, 0.8) 22%, rgba(0, 53, 187, 0.3) 100%, #0035bb 100%);
+  background-image: -webkit-linear-gradient(0deg, rgba(0, 28, 100, 0.8) 21%, rgba(0, 28, 100, 0.8) 22%, rgba(0, 53, 187, 0.3) 100%, #0035bb 100%);
+  background-image: -ms-linear-gradient(0deg, rgba(0, 28, 100, 0.8) 21%, rgba(0, 28, 100, 0.8) 22%, rgba(0, 53, 187, 0.3) 100%, #0035bb 100%);
+}
+
+/* line 18, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_extend.scss */
+.boxed-btn6, .boxed-btn6:hover {
+  background-image: -moz-linear-gradient(0deg, #24c0f1 0%, #4c9afe 100%);
+  background-image: -webkit-linear-gradient(0deg, #24c0f1 0%, #4c9afe 100%);
+  background-image: -ms-linear-gradient(0deg, #24c0f1 0%, #4c9afe 100%);
+}
+
+/* line 6, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/theme-default.scss */
+body {
+  font-family: "Work Sans", sans-serif;
+  font-weight: normal;
+  font-style: normal;
+}
+/* line 17, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/theme-default.scss */
+a,
+.button, button {
+  -webkit-transition: 0.3s;
+  -moz-transition: 0.3s;
+  -o-transition: 0.3s;
+  transition: 0.3s;
+}
+
+/* line 21, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/theme-default.scss */
+a:focus,
+.button:focus, button:focus {
+  text-decoration: none;
+  outline: none;
+}
+
+/* line 26, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/theme-default.scss */
+a:focus {
+  text-decoration: none;
+}
+
+/* line 29, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/theme-default.scss */
+a:focus,
+a:hover,
+.portfolio-cat a:hover,
+.footer -menu li a:hover {
+  text-decoration: none;
+}
+
+/* line 35, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/theme-default.scss */
+a,
+button {
+  outline: medium none;
+}
+
+/* line 39, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/theme-default.scss */
+h1, h2, h3, h4, h5 {
+  font-family: "Work Sans", sans-serif;
+  color: #191d34;
+}
+
+/* line 43, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/theme-default.scss */
+h1 a,
+h2 a,
+h3 a,
+h4 a,
+h5 a,
+h6 a {
+  color: inherit;
+}
+
+/* line 52, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/theme-default.scss */
+ul {
+  margin: 0px;
+  padding: 0px;
+}
+
+/* line 56, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/theme-default.scss */
+li {
+  list-style: none;
+}
+
+/* line 59, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/theme-default.scss */
+p {
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 30px;
+  color: #5c5c5c;
+  margin-bottom: 13px;
+  font-family: "Roboto", sans-serif;
+}
+
+/* line 68, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/theme-default.scss */
+
+
+/* line 74, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/theme-default.scss */
+*::-moz-selection {
+  background: #444;
+  color: #fff;
+  text-shadow: none;
+}
+
+/* line 79, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/theme-default.scss */
+::-moz-selection {
+  background: #444;
+  color: #fff;
+  text-shadow: none;
+}
+
+/* line 84, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/theme-default.scss */
+::selection {
+  background: #444;
+  color: #fff;
+  text-shadow: none;
+}
+
+/* line 89, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/theme-default.scss */
+*::-webkit-input-placeholder {
+  color: #cccccc;
+  font-size: 14px;
+  opacity: 1;
+}
+
+/* line 94, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/theme-default.scss */
+*:-ms-input-placeholder {
+  color: #cccccc;
+  font-size: 14px;
+  opacity: 1;
+}
+
+/* line 99, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/theme-default.scss */
+*::-ms-input-placeholder {
+  color: #cccccc;
+  font-size: 14px;
+  opacity: 1;
+}
+
+/* line 104, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/theme-default.scss */
+*::placeholder {
+  color: #cccccc;
+  font-size: 14px;
+  opacity: 1;
+}
+
+
+/* line 114, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/theme-default.scss */
+.mb-65 {
+  margin-bottom: 67px;
+}
+
+/* line 118, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/theme-default.scss */
+.black-bg {
+  background: #020c26 !important;
+}
+
+/* line 122, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/theme-default.scss */
+.white-bg {
+  background: #ffffff;
+}
+
+/* line 125, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/theme-default.scss */
+.gray-bg {
+  background: #f5f5f5;
+}
+
+
+
+/* line 141, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/theme-default.scss */
+.overlay {
+  position: relative;
+  z-index: 0;
+}
+
+/* line 145, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/theme-default.scss */
+.overlay::before {
+  position: absolute;
+  content: "";
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+/* line 156, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/theme-default.scss */
+.overlay2 {
+  position: relative;
+  z-index: 0;
+}
+
+/* line 160, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/theme-default.scss */
+.overlay2::before {
+  position: absolute;
+  content: "";
+  background-color: #000000;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  opacity: 0.3;
+}
+
+/* line 172, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/theme-default.scss */
+.overlay_skyblue {
+  position: relative;
+  z-index: 0;
+}
+
+/* line 176, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/theme-default.scss */
+.overlay_skyblue::before {
+  position: absolute;
+  content: "";
+  background-color: #5DB2FF;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  opacity: 0.8;
+}
+
+/* line 189, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/theme-default.scss */
+.bradcam_overlay {
+  position: relative;
+  z-index: 0;
+}
+
+/* line 193, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/theme-default.scss */
+.bradcam_overlay::before {
+  position: absolute;
+  content: "";
+  /* Permalink - use to edit and share this gradient: https://colorzilla.com/gradient-editor/#5db2ff+0,7db9e8+100&1+24,0+96 */
+  background: -moz-linear-gradient(left, #5db2ff 0%, #65b4f9 24%, rgba(124, 185, 233, 0) 96%, rgba(125, 185, 232, 0) 100%);
+  /* FF3.6-15 */
+  background: -webkit-linear-gradient(left, #5db2ff 0%, #65b4f9 24%, rgba(124, 185, 233, 0) 96%, rgba(125, 185, 232, 0) 100%);
+  /* Chrome10-25,Safari5.1-6 */
+  background: linear-gradient(to right, #5db2ff 0%, #65b4f9 24%, rgba(124, 185, 233, 0) 96%, rgba(125, 185, 232, 0) 100%);
+  /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+  filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#5db2ff', endColorstr='#007db9e8',GradientType=1 );
+  /* IE6-9 */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  opacity: 1;
+}
+
+/* line 209, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/theme-default.scss */
+.section-padding {
+  padding-top: 120px;
+  padding-bottom: 120px;
+}
+
+/* line 213, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/theme-default.scss */
+.pt-120 {
+  padding-top: 120px;
+}
+
+/* button style */
+/* line 219, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/theme-default.scss */
+.owl-carousel .owl-nav div {
+  background: transparent;
+  height: 50px;
+  left: 0px;
+  position: absolute;
+  text-align: center;
+  top: 50%;
+  -webkit-transform: translateY(-50%);
+  -ms-transform: translateY(-50%);
+  transform: translateY(-50%);
+  -webkit-transition: all 0.3s ease 0s;
+  -o-transition: all 0.3s ease 0s;
+  transition: all 0.3s ease 0s;
+  width: 50px;
+  color: #fff;
+  background-color: transparent;
+  -webkit-border-radius: 5px;
+  -moz-border-radius: 5px;
+  border-radius: 5px;
+  left: 50px;
+  font-size: 15px;
+  line-height: 50px;
+  border: 1px solid #fff;
+  left: 140px;
+}
+
+/* line 246, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/theme-default.scss */
+.owl-carousel .owl-nav div.owl-next {
+  left: auto;
+  right: 140px;
+}
+
+/* line 251, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/theme-default.scss */
+.owl-carousel .owl-nav div.owl-next i {
+  position: relative;
+  right: 0;
+}
+
+/* line 258, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/theme-default.scss */
+.owl-carousel .owl-nav div.owl-prev i {
+  position: relative;
+  top: 0px;
+}
+
+/* line 268, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/theme-default.scss */
+.owl-carousel:hover .owl-nav div {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* line 271, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/theme-default.scss */
+.owl-carousel:hover .owl-nav div:hover {
+  color: #fff;
+  background: #009DFF;
+  border: 1px solid transparent;
+}
+
+/* line 281, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/theme-default.scss */
+.mb-20px {
+  margin-bottom: 20px;
+}
+
+/* line 285, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/theme-default.scss */
+.mb-55 {
+  margin-bottom: 55px;
+}
+
+/* line 288, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/theme-default.scss */
+.mb-40 {
+  margin-bottom: 40px;
+}
+
+/* line 1, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_btn.scss */
+.boxed-btn {
+  background: #fff;
+  color: #296ea4 !important;
+  display: inline-block;
+  padding: 18px 30px;
+  font-family: "Work Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  border: 1px solid #27bcf2;
+  text-transform: capitalize;
+  cursor: pointer;
+  -webkit-border-radius: 3px;
+  -moz-border-radius: 3px;
+  border-radius: 3px;
+}
+
+@media (max-width: 767px) {
+  /* line 1, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_btn.scss */
+  .boxed-btn {
+    font-size: 15px;
+  }
+}
+
+/* line 16, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_btn.scss */
+.boxed-btn:hover {
+  background: #009DFF;
+  color: #fff !important;
+  border: 1px solid #009DFF;
+}
+
+/* line 21, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_btn.scss */
+.boxed-btn:focus {
+  outline: none;
+}
+
+/* line 27, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_btn.scss */
+.boxed-btn3 {
+  /* Permalink - use to edit and share this gradient: https://colorzilla.com/gradient-editor/#0181f5+0,5db2ff+100 */
+  background: #0181f5;
+  /* Old browsers */
+  background: -moz-linear-gradient(left, #0181f5 0%, #5db2ff 100%);
+  /* FF3.6-15 */
+  background: -webkit-linear-gradient(left, #0181f5 0%, #5db2ff 100%);
+  /* Chrome10-25,Safari5.1-6 */
+  background: linear-gradient(to right, #0181f5 0%, #5db2ff 100%);
+  /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+  filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#0181f5', endColorstr='#5db2ff',GradientType=1 );
+  /* IE6-9 */
+  color: #fff;
+  display: inline-block;
+  padding: 18px 44px;
+  font-family: "Work Sans", sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  border: 0;
+  border: 1px solid transparent;
+  -webkit-border-radius: 4px;
+  -moz-border-radius: 4px;
+  border-radius: 4px;
+  text-align: center;
+  color: #fff !important;
+  text-transform: capitalize;
+  -webkit-transition: 0.5s;
+  -moz-transition: 0.5s;
+  -o-transition: 0.5s;
+  transition: 0.5s;
+  cursor: pointer;
+}
+
+/* line 49, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_btn.scss */
+.boxed-btn3:hover {
+  background: #fff;
+  color: #009DFF !important;
+  border: 1px solid #009DFF;
+}
+
+/* line 54, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_btn.scss */
+.boxed-btn3:focus {
+  outline: none;
+}
+
+/* line 57, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_btn.scss */
+.boxed-btn3.large-width {
+  width: 220px;
+}
+
+/* line 63, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_btn.scss */
+.boxed-btn5 {
+  border: 1px solid #fff;
+  color: #fff;
+  display: inline-block;
+  padding: 17px 44px;
+  font-family: "Work Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  -webkit-border-radius: 4px;
+  -moz-border-radius: 4px;
+  border-radius: 4px;
+  text-align: center;
+  color: #fff !important;
+  text-transform: capitalize;
+  -webkit-transition: 0.5s;
+  -moz-transition: 0.5s;
+  -o-transition: 0.5s;
+  transition: 0.5s;
+  cursor: pointer;
+}
+
+/* line 77, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_btn.scss */
+.boxed-btn5:hover {
+  background: #fff;
+  color: #000 !important;
+  border: 1px solid #fff;
+}
+
+/* line 82, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_btn.scss */
+.boxed-btn5:focus {
+  outline: none;
+}
+
+/* line 87, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_btn.scss */
+.boxed-btn6 {
+  color: #fff;
+  display: inline-block;
+  padding: 17px 44px;
+  font-family: "Work Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  -webkit-border-radius: 4px;
+  -moz-border-radius: 4px;
+  border-radius: 4px;
+  text-align: center;
+  color: #fff !important;
+  text-transform: capitalize;
+  -webkit-transition: 0.5s;
+  -moz-transition: 0.5s;
+  -o-transition: 0.5s;
+  transition: 0.5s;
+  cursor: pointer;
+  background-position: 100% 0;
+}
+
+/* line 102, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_btn.scss */
+.boxed-btn6:hover {
+  background-position: 300% 0;
+}
+
+/* line 106, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_btn.scss */
+.boxed-btn6:focus {
+  outline: none;
+}
+
+/* line 111, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_btn.scss */
+.boxed-btn3-white {
+  color: #fff;
+  display: inline-block;
+  padding: 17px 32px;
+  font-family: "Work Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  border: 0;
+  border: 1px solid #fff;
+  -webkit-border-radius: 5px;
+  -moz-border-radius: 5px;
+  border-radius: 5px;
+  text-align: center;
+  color: #fff !important;
+  text-transform: capitalize;
+  -webkit-transition: 0.5s;
+  -moz-transition: 0.5s;
+  -o-transition: 0.5s;
+  transition: 0.5s;
+  cursor: pointer;
+}
+
+/* line 127, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_btn.scss */
+.boxed-btn3-white:hover {
+  background: #fff;
+  color: #009DFF !important;
+  border: 1px solid transparent;
+}
+
+/* line 132, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_btn.scss */
+.boxed-btn3-white:focus {
+  outline: none;
+}
+
+/* line 135, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_btn.scss */
+.boxed-btn3-white.large-width {
+  width: 220px;
+}
+
+/* line 140, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_btn.scss */
+.boxed-btn3-white-2 {
+  color: #5DB2FF !important;
+  display: inline-block;
+  padding: 9px 24px;
+  font-family: "Work Sans", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  border: 0;
+  border: 1px solid #5DB2FF;
+  -webkit-border-radius: 5px;
+  -moz-border-radius: 5px;
+  border-radius: 5px;
+  text-align: center;
+  text-transform: capitalize;
+  -webkit-transition: 0.5s;
+  -moz-transition: 0.5s;
+  -o-transition: 0.5s;
+  transition: 0.5s;
+  cursor: pointer;
+}
+
+/* line 155, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_btn.scss */
+.boxed-btn3-white-2:hover {
+  background: #5DB2FF;
+  color: #fff !important;
+  border: 1px solid transparent;
+}
+
+/* line 160, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_btn.scss */
+.boxed-btn3-white-2:focus {
+  outline: none;
+}
+
+/* line 163, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_btn.scss */
+.boxed-btn3-white-2.large-width {
+  width: 220px;
+}
+
+/* line 167, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_btn.scss */
+.boxed-btn2 {
+  background: transparent;
+  color: #fff;
+  display: inline-block;
+  padding: 18px 24px;
+  font-family: "Work Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  border: 0;
+  border: 1px solid #fff;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* line 179, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_btn.scss */
+.boxed-btn2:hover {
+  background: #fff;
+  color: #131313 !important;
+}
+
+/* line 183, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_btn.scss */
+.boxed-btn2:focus {
+  outline: none;
+}
+
+/* line 187, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_btn.scss */
+.line-button {
+  color: #919191;
+  font-size: 16px;
+  font-weight: 400;
+  display: inline-block;
+  position: relative;
+  padding-right: 5px;
+  padding-bottom: 2px;
+}
+
+/* line 195, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_btn.scss */
+.line-button::before {
+  position: absolute;
+  content: "";
+  background: #919191;
+  width: 100%;
+  height: 1px;
+  bottom: 0;
+  left: 0;
+}
+
+/* line 204, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_btn.scss */
+.line-button:hover {
+  color: #009DFF;
+}
+
+/* line 207, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_btn.scss */
+.line-button:hover::before {
+  background: #009DFF;
+}
+
+
+/* line 2, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_section_title.scss */
+.section_title h3 {
+  font-size: 50px;
+  font-weight: 600;
+  line-height: 48px;
+  color: #191d34;
+  position: relative;
+  z-index: 1;
+  padding-bottom: 15px;
+}
+
+@media (max-width: 767px) {
+  /* line 2, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_section_title.scss */
+  .section_title h3 {
+    font-size: 30px;
+    line-height: 36px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  /* line 2, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_section_title.scss */
+  .section_title h3 {
+    font-size: 36px;
+    line-height: 42px;
+  }
+}
+
+@media (max-width: 767px) {
+  /* line 18, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_section_title.scss */
+  .section_title h3 br {
+    display: none;
+  }
+}
+
+/* line 24, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_section_title.scss */
+.section_title p {
+  font-size: 16px;
+  color: white;
+  line-height: 30px;
+  margin-bottom: 0;
+}
+
+@media (max-width: 767px) {
+  /* line 29, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_section_title.scss */
+  .section_title p br {
+    display: none;
+  }
+}
+
+/* line 37, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_section_title.scss */
+.mb-100 {
+  margin-bottom: 100px;
+}
+
+@media (max-width: 767px) {
+  /* line 37, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_section_title.scss */
+  .mb-100 {
+    margin-bottom: 40px;
+  }
+}
+
+@media (max-width: 767px) {
+  /* line 4, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_slick-nav.scss */
+  .mobile_menu {
+    position: absolute;
+    right: 0px;
+    width: 100%;
+    z-index: 9;
+  }
+}
+
+/* line 13, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_slick-nav.scss */
+.slicknav_menu .slicknav_nav {
+  background: #fff;
+  float: right;
+  margin-top: 0;
+  padding: 0;
+  width: 95%;
+  padding: 0;
+  border-radius: 0px;
+  margin-top: 5px;
+  position: absolute;
+  left: 0;
+  right: 0;
+  margin: auto;
+  top: 11px;
+}
+
+/* line 28, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_slick-nav.scss */
+.slicknav_menu .slicknav_nav a:hover {
+  background: transparent;
+  color: #009DFF;
+}
+
+/* line 32, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_slick-nav.scss */
+.slicknav_menu .slicknav_nav a.active {
+  color: #009DFF;
+}
+
+@media (max-width: 767px) {
+  /* line 35, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_slick-nav.scss */
+  .slicknav_menu .slicknav_nav a i {
+    display: none;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  /* line 35, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_slick-nav.scss */
+  .slicknav_menu .slicknav_nav a i {
+    display: none;
+  }
+}
+
+/* line 44, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_slick-nav.scss */
+.slicknav_menu .slicknav_nav .slicknav_btn {
+  background-color: transparent;
+  cursor: pointer;
+  margin-bottom: 10px;
+  margin-top: -40px;
+  position: relative;
+  z-index: 99;
+  border: 1px solid #ddd;
+  top: 3px;
+  right: 5px;
+  top: -36px;
+}
+
+/* line 55, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_slick-nav.scss */
+.slicknav_menu .slicknav_nav .slicknav_btn .slicknav_icon {
+  margin-right: 6px;
+  margin-top: 3px;
+  position: relative;
+  padding-bottom: 3px;
+  top: -11px;
+  right: -5px;
+}
+
+@media (max-width: 767px) {
+  /* line 12, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_slick-nav.scss */
+  .slicknav_menu {
+    margin-right: 0px;
+  }
+}
+
+/* line 72, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_slick-nav.scss */
+.slicknav_nav .slicknav_arrow {
+  float: right;
+  font-size: 22px;
+  position: relative;
+  top: -9px;
+}
+
+/* line 78, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_slick-nav.scss */
+.slicknav_btn {
+  background-color: transparent;
+  cursor: pointer;
+  margin-bottom: 10px;
+  position: relative;
+  z-index: 99;
+  border: none;
+  border-radius: 3px;
+  top: 5px;
+  padding: 5px;
+  right: 5px;
+  margin-top: -5px;
+  top: -31px;
+}
+
+/* line 92, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_slick-nav.scss */
+.slicknav_btn {
+  background-color: transparent;
+  cursor: pointer;
+  margin-bottom: 10px;
+  position: relative;
+  z-index: 99;
+  border: none;
+  border-radius: 3px;
+  top: 5px;
+  padding: 5px;
+  right: 0;
+  margin-top: -5px;
+  top: -24px;
+}
+
+/* line 106, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_slick-nav.scss */
+.slicknav_icon-bar {
+  background: #fff !important;
+}
+
+/* line 1, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_header.scss */
+.header-area {
+  position: absolute;
+  left: 0;
+  right: 0;
+  width: 100%;
+  top: 0;
+  z-index: 9;
+}
+
+@media (max-width: 767px) {
+  /* line 1, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_header.scss */
+  .header-area {
+    padding-top: 0;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  /* line 1, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_header.scss */
+  .header-area {
+    padding-top: 0;
+  }
+}
+
+/* line 14, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_header.scss */
+.header-area .main-header-area {
+  /* margin-top: 0; */
+  background: rgba(23, 93, 254, 0.85);
+  line-height: 1.5vh;
+  margin-bottom: 0%;
+}
+
+@media (max-width: 767px) {
+  /* line 14, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_header.scss */
+  .header-area .main-header-area {
+    padding: 10px 10px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  /* line 14, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_header.scss */
+  .header-area .main-header-area {
+    padding: 10px 10px;
+  }
+}
+
+@media (max-width: 767px) {
+  /* line 23, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_header.scss */
+  .header-area .main-header-area .logo-img {
+    text-align: left;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  /* line 23, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_header.scss */
+  .header-area .main-header-area .logo-img {
+    text-align: left;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1200px) {
+  /* line 23, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_header.scss */
+  .header-area .main-header-area .logo-img {
+    text-align: left;
+  }
+}
+
+@media (max-width: 767px) {
+  /* line 36, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_header.scss */
+  .header-area .main-header-area .logo-img img {
+    width: 70px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  /* line 36, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_header.scss */
+  .header-area .main-header-area .logo-img img {
+    width: 70px;
+  }
+}
+
+/* line 48, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_header.scss */
+.header-area .main-header-area .book_room {
+  display: -webkit-box;
+  display: -moz-box;
+  display: -ms-flexbox;
+  display: -webkit-flex;
+  display: flex;
+  -webkit-align-items: center;
+  -moz-align-items: center;
+  -ms-align-items: center;
+  align-items: center;
+  -webkit-justify-content: flex-end;
+  -moz-justify-content: flex-end;
+  -ms-justify-content: flex-end;
+  justify-content: flex-end;
+  -ms-flex-pack: flex-end;
+}
+
+/* line 54, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_header.scss */
+.header-area .main-header-area .book_room .socail_links ul li {
+  display: inline-block;
+
+}
+
+
+/* line 61, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_header.scss */
+.header-area .main-header-area .book_room .socail_links ul li a:hover {
+  color: #fff;
+}
+
+/* line 69, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_header.scss */
+.header-area .main-header-area .book_room .book_btn a {
+  background: #fff;
+  font-size: 18px;
+  font-weight: 400;
+  color: #002278;
+  padding: 15px 35px 20px 35px;
+  font-family: "Work Sans", sans-serif;
+  display: inline-block;
+  display: flex;
+  line-height: 1.5;
+  -webkit-border-radius: 3px;
+  -moz-border-radius: 3px;
+  border-radius: 10px;
+
+}
+
+.header-area .main-header-area .book_room .book_btn a {
+  display: block;
+  margin-right: 12px;
+}
+/* line 79, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_header.scss */
+.header-area .main-header-area .book_room .book_btn a:hover {
+  background: #002278;
+  color: #fff;
+}
+
+/* line 87, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_header.scss */
+.header-area .main-header-area .main-menu {
+  text-align: center;
+}
+
+/* line 90, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_header.scss */
+.header-area .main-header-area .main-menu ul li {
+  display: inline-block;
+  position: relative;
+  margin-right: 33px;
+}
+
+@media (min-width: 992px) and (max-width: 1200px) {
+  /* line 90, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_header.scss */
+  .header-area .main-header-area .main-menu ul li {
+    margin-right: 20px;
+  }
+}
+
+@media (min-width: 1200px) and (max-width: 1500px) {
+  /* line 90, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_header.scss */
+  .header-area .main-header-area .main-menu ul li {
+    margin-right: 25px;
+  }
+}
+
+
+/* line 103, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_header.scss */
+.header-area .main-header-area .main-menu ul li a {
+  color: #fff;
+  font-size: 20px;
+  text-transform: capitalize;
+  font-weight: 500;
+  display: inline-block;
+  padding: 47px 0px 48px 0px;
+  font-family: "Work Sans", sans-serif;
+  position: relative;
+  text-transform: capitalize;
+}
+
+@media (min-width: 992px) and (max-width: 1200px) {
+  /* line 103, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_header.scss */
+  .header-area .main-header-area .main-menu ul li a {
+    font-size: 15px;
+  }
+}
+
+@media (min-width: 1200px) and (max-width: 1500px) {
+  /* line 103, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_header.scss */
+  .header-area .main-header-area .main-menu ul li a {
+    font-size: 15px;
+  }
+}
+
+/* line 122, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_header.scss */
+.header-area .main-header-area .main-menu ul li a i {
+  font-size: 9px;
+}
+
+@media (max-width: 767px) {
+  /* line 122, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_header.scss */
+  .header-area .main-header-area .main-menu ul li a i {
+    display: none !important;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  /* line 122, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_header.scss */
+  .header-area .main-header-area .main-menu ul li a i {
+    display: none !important;
+  }
+}
+
+/* line 153, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_header.scss */
+.header-area .main-header-area .main-menu ul li a:hover {
+  color: #e7d164;
+}
+
+/* line 157, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_header.scss */
+.header-area .main-header-area .main-menu ul li .submenu {
+  position: absolute;
+  left: 0;
+  top: 140%;
+  background: #fff;
+  width: 200px;
+  z-index: 2;
+  box-shadow: 0 0 10px rgba(193, 78, 78, 0.02);
+  opacity: 0;
+  visibility: hidden;
+  text-align: left;
+  -webkit-transition: 0.6s;
+  -moz-transition: 0.6s;
+  -o-transition: 0.6s;
+  transition: 0.6s;
+}
+
+/* line 169, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_header.scss */
+.header-area .main-header-area .main-menu ul li .submenu li {
+  display: block;
+}
+
+/* line 171, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_header.scss */
+.header-area .main-header-area .main-menu ul li .submenu li a {
+  padding: 10px 15px;
+  position: inherit;
+  -webkit-transition: 0.3s;
+  -moz-transition: 0.3s;
+  -o-transition: 0.3s;
+  transition: 0.3s;
+  display: block;
+  color: #000;
+}
+
+/* line 177, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_header.scss */
+.header-area .main-header-area .main-menu ul li .submenu li a::before {
+  display: none;
+}
+
+/* line 181, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_header.scss */
+.header-area .main-header-area .main-menu ul li .submenu li:hover a {
+  color: #000;
+}
+
+/* line 186, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_header.scss */
+.header-area .main-header-area .main-menu ul li:hover > .submenu {
+  opacity: 1;
+  visibility: visible;
+  top: 100%;
+}
+
+/* line 191, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_header.scss */
+.header-area .main-header-area .main-menu ul li:hover > a::before {
+  opacity: 1;
+  transform: scaleX(1);
+}
+
+/* line 195, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_header.scss */
+.header-area .main-header-area .main-menu ul li:first-child a {
+  padding-left: 0;
+}
+
+/* line 201, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_header.scss */
+.header-area .main-header-area.sticky {
+  box-shadow: 0px 3px 16px 0px rgba(0, 0, 0, 0.1);
+  position: fixed;
+  width: 100%;
+  top: -70px;
+  left: 0;
+  right: 0;
+  z-index: 999;
+  transform: translateY(70px);
+  transition: transform 500ms ease, background 500ms ease;
+  -webkit-transition: transform 500ms ease, background 500ms ease;
+  box-shadow: 0px 3px 16px 0px rgba(0, 0, 0, 0.1);
+  background: #000;
+}
+
+@media (max-width: 767px) {
+  /* line 201, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_header.scss */
+  .header-area .main-header-area.sticky {
+    padding: 10px 10px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  /* line 201, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_header.scss */
+  .header-area .main-header-area.sticky {
+    padding: 10px 10px;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1200px) {
+  /* line 201, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_header.scss */
+  .header-area .main-header-area.sticky {
+    padding: 10px 20px;
+  }
+}
+
+@media (min-width: 1200px) and (max-width: 1500px) {
+  /* line 201, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_header.scss */
+  .header-area .main-header-area.sticky {
+    padding: 10px 20px;
+  }
+}
+
+/* line 226, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_header.scss */
+.header-area .main-header-area.sticky .main-menu {
+  padding: 0;
+}
+
+
+/* line 8, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_slider.scss */
+.slider_area .single_slider {
+  height: 960px;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+}
+
+@media (max-width: 767px) {
+  /* line 8, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_slider.scss */
+  .slider_area .single_slider {
+    height: 500px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  /* line 8, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_slider.scss */
+  .slider_area .single_slider {
+    height: 700px;
+  }
+}
+.slider_area{
+  background-image: url(../img/about/female-doctor-hospital.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+  /* background-attachment: fixe */
+  top: 0;
+  left: 0;
+  margin-top: 0%;
+}
+
+/* line 28, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_slider.scss */
+.slider_area .single_slider .slider_text h3 {
+  color: #fff;
+  font-family: "Work Sans", sans-serif;
+  font-size: 70px;
+  font-weight: 600;
+  line-height: 95px;
+  margin-top: 22px;
+  margin-bottom: 42px;
+  text-align: center;
+}
+
+
+@media (max-width: 767px) {
+  /* line 28, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_slider.scss */
+  .slider_area .single_slider .slider_text h3 {
+    font-size: 33px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  /* line 28, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_slider.scss */
+  .slider_area .single_slider .slider_text h3 {
+    font-size: 55px;
+    line-height: 65px;
+  }
+}
+
+/* line 49, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_slider.scss */
+.slider_area .single_slider .slider_text p {
+  font-size: 18px;
+  font-weight: 400;
+  color: white;
+  margin-bottom: 40px;
+  margin-top: 10px;
+  text-align: center;
+}
+
+@media (min-width: 992px) and (max-width: 1200px) {
+  /* line 49, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_slider.scss */
+  .slider_area .single_slider .slider_text p {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 767px) {
+  /* line 49, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_slider.scss */
+  .slider_area .single_slider .slider_text p {
+    font-size: 16px;
+  }
+}
+
+/* line 1, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_about.scss */
+.welcome_clicnic_area {
+  padding-top: 200px;
+  padding-bottom: 230px;
+}
+
+@media (max-width: 767px) {
+  /* line 1, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_about.scss */
+  .welcome_clicnic_area {
+    padding-top: 70px;
+    padding-bottom: 70px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  /* line 1, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_about.scss */
+  .welcome_clicnic_area {
+    padding-top: 100px;
+    padding-bottom: 100px;
+  }
+}
+
+/* line 12, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_about.scss */
+.welcome_clicnic_area .welcome_thumb {
+  position: relative;
+  z-index: 0;
+}
+
+/* line 15, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_about.scss */
+.welcome_clicnic_area .welcome_thumb .thumb_1 {
+  left: 0;
+  margin-left: 0px;
+  position: relative;
+  margin-left: 30px;
+}
+
+/* line 20, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_about.scss */
+.welcome_clicnic_area .welcome_thumb .thumb_1::before {
+  background: #e0fbff;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  content: '';
+  z-index: -1;
+  -webkit-border-radius: 5px;
+  -moz-border-radius: 5px;
+  border-radius: 5px;
+  left: -30px;
+  bottom: -30px;
+}
+
+/* line 33, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_about.scss */
+.welcome_clicnic_area .welcome_thumb .thumb_1 img {
+  width: 100%;
+  -webkit-border-radius: 5px;
+  -moz-border-radius: 5px;
+  border-radius: 5px;
+}
+
+@media (max-width: 767px) {
+  /* line 33, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_about.scss */
+  .welcome_clicnic_area .welcome_thumb .thumb_1 img {
+    width: 100%;
+  }
+}
+
+/* line 42, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_about.scss */
+.welcome_clicnic_area .welcome_docmed_info {
+  padding-left: 40px;
+}
+
+@media (max-width: 767px) {
+  /* line 42, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_about.scss */
+  .welcome_clicnic_area .welcome_docmed_info {
+    padding-left: 0;
+    margin-top: 80px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  /* line 42, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_about.scss */
+  .welcome_clicnic_area .welcome_docmed_info {
+    padding-left: 0;
+    margin-top: 100px;
+  }
+}
+
+/* line 52, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_about.scss */
+.welcome_clicnic_area .welcome_docmed_info h3 {
+  font-weight: 300;
+  font-size: 50px;
+  margin-bottom: 40px;
+  line-height: 60px;
+}
+
+/* line 57, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_about.scss */
+.welcome_clicnic_area .welcome_docmed_info h3 span {
+  display: block;
+  color: #1a1a1a;
+  font-weight: 700;
+}
+
+@media (max-width: 767px) {
+  /* line 52, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_about.scss */
+  .welcome_clicnic_area .welcome_docmed_info h3 {
+    font-size: 30px;
+    line-height: 1.2;
+  }
+}
+
+@media (max-width: 767px) {
+  /* line 66, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_about.scss */
+  .welcome_clicnic_area .welcome_docmed_info h3 br {
+    display: none;
+  }
+}
+
+/* line 72, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_about.scss */
+.welcome_clicnic_area .welcome_docmed_info p {
+  font-size: 16px;
+  color: #6b6a6a;
+  line-height: 28px;
+}
+
+/* line 77, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_about.scss */
+.welcome_clicnic_area .welcome_docmed_info ul {
+  margin-bottom: 46px;
+  margin-top: 20px;
+}
+
+/* line 80, ../../Arafath/CL/january 2020/241. Medical/HTML/scss/_about.scss */
+.welcome_clicnic_area .welcome_docmed_info ul li {
+  color: #1a1a1a;
+  font-size: 16px;
+  line-height: 44px;
+  position: relative;
+  padding-left: 40px;
+}
+
+
+
+
+
+/* my code  */
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+:root {
+    --primary-color: #2563eb;
+    --secondary-color: #10b981;
+    --accent-color: #f59e0b;
+    --text-dark: #1f2937;
+    --text-light: #6b7280;
+    --bg-light: #f8fafc;
+    --white: #ffffff;
+    --border-color: #e5e7eb;
+}
+.header-area {
+    background-color: var(--white);
+    /* padding: 1rem 0; */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo-img {
+    display: flex;
+    align-items: center;
+}
+
+.logo-img a {
+    font-size: 1.5rem;
+    font-weight: 700;
+    /* color: var(--primary-color); */
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+.logo-img img {
+    max-height: 40px;
+    width: auto;
+}
+
+.main-menu ul li a {
+    color: var(--text-dark);
+    /* font-size: 35px; */
+    font-weight: 500;
+    text-transform: capitalize;
+    transition: color 0.3s ease;
+    text-decoration: none;
+}
+
+.main-menu ul li a:hover {
+    color: var(--primary-color);
+}
+nav ul li a{
+    display: flex;
+}
+
+.book_btn a {
+    margin-left: 1rem;
+    padding: 0.5rem 1.5rem;
+    border-radius: 0.5rem;
+    background-color: var(--primary-color);
+    color: var(--white);
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.book_btn a:hover {
+    background-color: var(--secondary-color);
+}
+
+.slider_area {
+    position: relative;
+    min-height: 500px;
+}
+
+.slider_bg_1 {
+    background: url('img/about/female-doctor-hospital.jpg');
+    top: 0;
+    left: 0;
+    margin-top: 0%;
+}
+
+.welcome_clicnic_area {
+    padding: 5rem 0;
+}
+
+.welcome_docmed_info h3 {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.welcome_docmed_info ul {
+    list-style: none;
+    padding: 0;
+}
+
+.welcome_docmed_info ul li {
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+}
+.welcome_docmed_info ul li i{
+  font-size: 20px;
+  color: blue;
+}
+
+.boxed-btn6 {
+    padding: 0.75rem 2rem;
+    background-color: var(--primary-color);
+    color: var(--white);
+    border-radius: 0.5rem;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.boxed-btn6:hover {
+    background-color: var(--secondary-color);
+}
+
+.features-section {
+    padding: 5rem 0;
+    background-color: var(--bg-light);
+}
+
+.feature-card {
+    background: var(--white);
+    border-radius: 1rem;
+    padding: 2rem;
+    height: 100%;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: none;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.feature-icon {
+    font-size: 3rem;
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+}
+
+.feature-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: var(--text-dark);
+}
+
+.feature-description {
+    color: var(--text-light);
+    line-height: 1.6;
+}
+
+.stats-section {
+    padding: 4rem 0;
+    background: var(--primary-color);
+    color: var(--white);
+    justify-content: center;
+    padding-left: 500px ;
+}
+
+.stat-item {
+    text-align: center;
+}
+
+.stat-number {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.stat-label {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+.how-it-works-section {
+    padding: 5rem 0;
+    background-color: var(--bg-light);
+}
+
+.timeline {
+    position: relative;
+    padding: 2rem 0;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background: var(--primary-color);
+    transform: translateX(-50%);
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 3rem;
+}
+
+.timeline-item:nth-child(odd) .timeline-content {
+    margin-right: 55%;
+}
+
+.timeline-item:nth-child(even) .timeline-content {
+    margin-left: 55%;
+}
+
+.timeline-marker {
+    position: absolute;
+    left: 50%;
+    top: 2rem;
+    width: 20px;
+    height: 20px;
+    background: var(--primary-color);
+    border-radius: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+}
+
+.timeline-content {
+    background: var(--white);
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.footer-area {
+    background: var(--text-dark);
+    padding: 3rem 0;
+}
+
+.footer-area h5 {
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.footer-area .text-muted {
+    color: #9ca3af !important;
+}
+
+.footer-area .d-flex a {
+    transition: transform 0.3s, color 0.3s;
+}
+
+.footer-area .d-flex a:hover {
+    color: var(--primary);
+    transform: scale(1.2);
+}
+.right-cont{
+  text-align: right;
+}
+.footer-icons{
+  font-size: 20px;
+  gap: 20px;
+  color: white;
+}
+
+.footer-icons:hover{
+  color: white;
+}
+
+@media (max-width: 991px) {
+    .timeline::before {
+        left: 20px;
+    }
+
+    .timeline-item:nth-child(odd) .timeline-content,
+    .timeline-item:nth-child(even) .timeline-content {
+        margin-left: 50px;
+        margin-right: 20px;
+    }
+
+    .timeline-marker {
+        left: 20px;
+    }
+}
+
+/* Testimonial Section */
+.testimonial-card {
+  background: var(--white);
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  position: relative;
+  font-style: italic;
+  color: var(--text-light);
+}
+
+.testimonial-card::before {
+  content: '"';
+  font-size: 3rem;
+  color: var(--primary-color);
+  position: absolute;
+  top: -1rem;
+  left: 1rem;
+}
+
+.testimonial-card p {
+  margin-bottom: 1rem;
+}
+
+.testimonial-card .author {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-dark);
+  text-align: right;
+}

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin - Dashboard</title>
+
+    <!-- Fonts and Icons -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <!-- Vendor CSS -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body>
+    <header>
+        <div class="header-area">
+            <div class="main-header-area">
+                <div class="container">
+                    <div class="row align-items-center justify-content-between">
+                        <div class="logo-img">
+                            <a href="index.html" class="logo-link">
+                                <i class="fas fa-heartbeat"></i>
+                                MedAnalyzer
+                            </a>
+                        </div>
+                        <nav class="main-menu">
+                            <ul class="nav-links">
+                                <li><a href="dashboard.html">Dashboard</a></li>
+                                <li><a href="#">Prediction</a></li>
+                                <li><a href="profile.html">Profile</a></li>
+                                <li><a href="feedback.html">Feedback</a></li>
+                            </ul>
+                        </nav>
+                        <div class="profile-container">
+                            <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80"
+                                alt="Admin" class="profile-img">
+                            <div class="dropdown-content">
+                                <a href="profile.html"><i class="fas fa-user"></i> My Profile</a>
+                                <a href="/"><i class="fas fa-key"></i> Change Password</a>
+                                <a href="/"><i class="fas fa-cog"></i> Settings</a>
+                                <a href="admin-login.html"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                            </div>
+                        </div   >
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+
+
+    <!-- Dashboard Cards -->
+    <div class="main-content">
+        <div class="container">
+            <div class="page-title">
+                <h1>Admin Dashboard</h1>
+                <p>Welcome back, Dr. Sarah Johnson. Here's your latest analytics</p>
+            </div>
+
+            <div class="cards">
+                <!-- Card 1: ML Model Overview -->
+                <div class="card">
+                    <h3>ML Model</h3>
+                    <p>Random Forest Classifier</p>
+                    <div class="description">
+                        A robust ensemble learning method used for medical diagnosis. It predicts diseases based on
+                        patient symptoms with high reliability.
+                    </div>
+                    <i class="fas fa-brain card-icon"></i>
+                </div>
+
+                <!-- Card 2: Training Data -->
+                <div class="card">
+                    <h3>Training Dataset</h3>
+                    <p>5,000+ Records</p>
+                    <div class="description">
+                        Trained using a comprehensive dataset containing symptoms, diseases, and patient metadata to
+                        ensure model accuracy and reliability.
+                    </div>
+                    <i class="fas fa-database card-icon"></i>
+                </div>
+
+                <!-- Card 3: Model Accuracy -->
+                <div class="card">
+                    <h3>Accuracy</h3>
+                    <p>93.6%</p>
+                    <div class="description">
+                        Achieved a high classification accuracy, ensuring dependable results for clinical and diagnostic
+                        predictions.
+                    </div>
+                    <i class="fas fa-percentage card-icon"></i>
+                </div>
+
+                <!-- Card 4: Feedback -->
+                <div class="card">
+                    <h3>Feedback</h3>
+                    <p>+1.2K Reviews</p>
+                    <div class="description">
+                        Consistently positive feedback from users and clinicians validating the effectiveness of the
+                        system's predictions.
+                    </div>
+                    <i class="fas fa-comment-medical card-icon"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Footer -->
+    <footer class="footer-area text-light py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6 mb-4 mb-md-0">
+                    <div class="logo-img">
+                        <a href="index.html">
+                            <i class="fas fa-heartbeat me-2"></i> MedAnalyzer
+                        </a>
+                    </div>
+                    <p class="text-muted mb-3">ML-powered prescription analysis for safer healthcare.</p>
+                    <div class="d-flex gap-3 footer-icons">
+                        <a href="#" class="text-light"><i class="fab fa-linkedin fa-lg"></i></a>
+                        <a href="#" class="text-light"><i class="fab fa-twitter fa-lg"></i></a>
+                        <a href="#" class="text-light"><i class="fab fa-facebook fa-lg"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6 text-md-end right-cont">
+                    <p class="text-muted mb-2">© 2025 MedAnalyzer. All rights reserved.</p>
+                    <p class="text-muted mb-0">Made with <i class="fas fa-heart text-danger"></i> for better healthcare
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Profile dropdown functionality
+        document.addEventListener('DOMContentLoaded', function () {
+            const profileContainer = document.querySelector('.profile-container');
+
+            // Close dropdown when clicking outside
+            document.addEventListener('click', function (e) {
+                if (!profileContainer.contains(e.target)) {
+                    document.querySelector('.dropdown-content').style.display = 'none';
+                }
+            });
+
+            // Card hover animations
+            const cards = document.querySelectorAll('.card');
+            cards.forEach(card => {
+                card.addEventListener('mouseenter', () => {
+                    card.style.transform = 'translateY(-10px)';
+                });
+
+                card.addEventListener('mouseleave', () => {
+                    card.style.transform = 'translateY(0)';
+                });
+            });
+
+            // Update greeting with current time
+            const hour = new Date().getHours();
+            const greeting = document.querySelector('.page-title p');
+            if (hour < 12) {
+                greeting.textContent = 'Good morning, Dr. Sarah Johnson. Here are your latest analytics';
+            } else if (hour < 18) {
+                greeting.textContent = 'Good afternoon, Dr. Sarah Johnson. Here are your latest analytics';
+            } else {
+                greeting.textContent = 'Good evening, Dr. Sarah Johnson. Here are your latest analytics';
+            }
+        });
+    </script>
+</body>
+
+</html>

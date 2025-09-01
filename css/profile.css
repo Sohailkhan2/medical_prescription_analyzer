@@ -1,0 +1,251 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(to right, #e0f7fa, #fff);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.logout-btn {
+  background: linear-gradient(135deg, #ff6b6b, #ff4757);
+  color: #fff;
+  padding: 18px 30px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 50px;
+  /* box-shadow: 0 8px 25px rgba(255, 71, 87, 0.4); */
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 999;
+}
+
+.logout-btn:hover {
+  transform: scale(1.05) translateY(-2px);
+  box-shadow: 0 12px 30px rgba(255, 71, 87, 0.6);
+}
+
+.logout-btn:active {
+  transform: scale(0.98);
+  box-shadow: 0 4px 15px rgba(255, 71, 87, 0.3);
+}
+section {
+  min-height: 72vh;
+  align-items: center;
+  margin-top: 25vh;
+  padding: 20px;
+  /* margin-bottom: 10vh; */
+}
+
+.profile-card {
+  background: #ffffff;
+  padding: 45px;
+  border-radius: 20px;
+  max-width: 900px;
+  width: 100%;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 0.5s ease-in-out;
+  margin: auto;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.profile-card h2 {
+  text-align: center;
+  color: #00b894;
+  margin-bottom: 30px;
+  font-size: 28px;
+}
+
+.profile-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+}
+
+.profile-left {
+  flex: 1;
+  min-width: 220px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.profile-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 4px solid #00b894;
+  object-fit: cover;
+  margin-bottom: 15px;
+  transition: transform 0.3s;
+}
+
+.profile-img:hover {
+  transform: scale(1.05);
+}
+
+#file-upload {
+  margin-bottom: 15px;
+}
+
+.edit-btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+  width: 100%;
+  max-width: 200px;
+}
+
+.edit-btn:hover {
+  background-color: #0056b3;
+}
+
+.save-btn {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+  width: 100%;
+  max-width: 200px;
+}
+
+.save-btn:hover {
+  background-color: #218838;
+}
+
+.profile-right {
+  flex: 2;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.input-group label {
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #333;
+}
+
+.input-group input {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background: #f2f2f2;
+  transition: border-color 0.3s;
+}
+
+.input-group input:focus {
+  border-color: #00b894;
+  outline: none;
+}
+
+.input-group input:disabled {
+  background: #f8f9fa;
+  color: #6c757d;
+}
+
+.message {
+  padding: 15px;
+  margin: 20px 0;
+  border-radius: 5px;
+  text-align: center;
+  display: none;
+}
+
+.success {
+  background-color: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+header {
+  background: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo-img a {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #00b894;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+}
+
+.logo-img a i {
+  margin-right: 10px;
+}
+
+footer {
+  background: #333;
+  color: white;
+  padding: 30px 0;
+  margin-top: auto;
+}
+
+.footer-area {
+  background: #222;
+}
+
+.footer-icons a {
+  color: #00b894;
+  font-size: 1.2rem;
+  margin-right: 15px;
+  transition: color 0.3s;
+}
+
+.footer-icons a:hover {
+  color: #fff;
+}
+
+.right-cont {
+  text-align: right;
+}
+
+@media (max-width: 768px) {
+  .profile-content {
+    flex-direction: column;
+  }
+
+  .profile-left,
+  .profile-right {
+    width: 100%;
+  }
+
+  .right-cont {
+    text-align: left;
+    margin-top: 20px;
+  }
+}
